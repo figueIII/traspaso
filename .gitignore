@@ -1,3 +1,7 @@
 node_modules/
 prototipos/juego.js*
 /Traspaso-A.html
+dist/
+*.sqlite*
+.env*
+!.env.example

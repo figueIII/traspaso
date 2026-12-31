@@ -1,0 +1,1 @@
+{"compilerOptions":{"noEmit":true,"strict":true,"target":"ES2022","module":"ESNext","moduleResolution":"bundler","allowImportingTsExtensions":true,"types":["@webgpu/types","node"]},"include":["src","packages"]}

@@ -11,3 +11,7 @@ La versión inicial usaba un recurso OrbitControls inexistente en Three r160, ma
 
 ## Elección visual
 El usuario eligió A, Paseo de la Lima. Mantener la paleta de menta, los árboles redondeados y los toldos a rayas. B y C quedan como referencias.
+
+## Fase 2
+
+Adoptamos una cadena de trigo y pan, un almacén central y cuatro barrios para comparar rentabilidad sin un mapa real. Un día dura cuatro minutos. SQLite conserva una partida local. Los precios, tiempos y la tasa sobre grandes saldos son parámetros iniciales de diseño. Véanse [reglas y ensayos](juego.md) y [arquitectura](roadmap.md). El jugador eligió conservar el estilo A y avanzar gradualmente hacia mayor realismo. La fase 3 requiere una petición nueva.

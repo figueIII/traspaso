@@ -1,18 +1,25 @@
 {
-	"private": true,
-	"scripts": {
-		"build": "esbuild src/main.ts --bundle --minify --outfile=prototipos/juego.js",
-		"types": "tsc --noEmit --types @webgpu/types --strict --target es2022 --moduleResolution bundler src/main.ts",
-		"lint": "biome lint src",
-		"test": "python3 tests/ui.py"
-	},
-	"dependencies": {
-		"three": "0.180.0"
-	},
-	"devDependencies": {
-		"@types/three": "0.180.0",
-		"typescript": "5.9.3",
-		"esbuild": "0.27.3",
-		"@biomejs/biome": "2.3.8"
-	}
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/main.ts --bundle --minify --outfile=prototipos/juego.js && esbuild packages/client/main.ts --bundle --minify --outfile=dist/app.js",
+    "types": "tsc",
+    "lint": "biome lint src packages",
+    "test": "node --test tests/*.test.mjs && python3 tests/ui.py && python3 tests/game.py",
+    "jugar": "npm ci --no-audit --no-fund && npm start",
+    "start": "npm run build && node packages/server/main.ts",
+    "economia": "node packages/tools/economia.ts"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.3.8",
+    "@types/node": "^24.19.5",
+    "@types/three": "0.180.0",
+    "esbuild": "0.27.3",
+    "typescript": "5.9.3"
+  },
+  "workspaces": [
+    "packages/*"
+  ]
 }

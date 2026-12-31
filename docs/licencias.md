@@ -22,3 +22,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
+
+## Fase 2
+
+Los nuevos modelos, la interfaz y el icono del puesto se generan con código propio. La escena usa la misma versión de Three.js y los complementos indicados arriba. No se incorporan mapas, música ni paquetes de modelos externos. Node.js y su módulo integrado node:sqlite ejecutan el servidor local.

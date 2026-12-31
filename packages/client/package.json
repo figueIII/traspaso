@@ -1,0 +1,5 @@
+{
+	"name": "@traspaso/client",
+	"private": true,
+	"type": "module"
+}

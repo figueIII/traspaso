@@ -1,4 +1,4 @@
-name: Prototipos
+name: Traspaso
 on: [push, pull_request]
 permissions:
   contents: read
@@ -17,5 +17,6 @@ jobs:
       - run: npm run lint
       - run: npm run types
       - run: npm run build
+      - run: npm run economia
       - run: pip install playwright && python -m playwright install --with-deps chromium
       - run: npm test
